@@ -26,16 +26,16 @@ CoMemoは、保育園と家庭が協力して、子どもの日々の様子・�
 
 ## 使用技術
 
-| 項目 | 使用技術 |
-| --- | --- |
-| バックエンド | Java 21|
-| フロントエンド | HTML、CSS、JavaScript |
-| フレームワーク | Spring Boot 
-| データベース | PostgreSQL |
-| ORM | Spring Data JPA |
-| 開発環境 | Eclipse |
-| バージョン管理 | Git / GitHub |
-
+| 項目 | 使用技術 | バージョン |
+| --- | --- | --- |
+| バックエンド | Java | 21 |
+| フロントエンド | HTML、CSS、JavaScript | ― |
+| フレームワーク | Spring Boot | 4.1.2 |
+| データベース | PostgreSQL | 15.17 |
+| ORM | Spring Data JPA | Spring Bootに準拠 |
+| ビルドツール | Gradle | Gradle Wrapperに準拠 |
+| 開発環境 | Eclipse | ― |
+| バージョン管理 | Git / GitHub | ― |
 
 ## チーム体制
 
@@ -522,5 +522,3 @@ git switch -c feature/次の機能名
 14. TLがmainへマージする。
 15. TLが作業用ブランチを削除する。
 16. IssueとProjectsの完了状況を確認する。共有する。
-
-- 問題を一人で抱え込まない。
