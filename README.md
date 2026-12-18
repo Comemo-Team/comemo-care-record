@@ -98,46 +98,11 @@ mainとdevelopには以下のルールを適用する。
 - 管理者による保護ルールの回避は禁止。
 - Force pushおよびブランチの削除は禁止。
 
-### 3. Gitの操作手順
+### 3. コミット
 
-#### 初回のみ
-
-```bash
-git clone https://github.com/Comemo-Team/comemo-care-record.git
-cd comemo-care-record
-```
-
-#### 作業開始時
-
-```bash
-git status
-git fetch origin
-git switch develop
-git pull --ff-only origin develop
-git switch -c feature/function-name
-```
-※ feature/function-name は、担当する作業に合わせて変更すること。
-未コミットの変更がある場合は、内容を確認してからブランチを切り替える。
-
-#### Commit・Push
-
-```bash
-git status
-git add .
-git diff --cached
-git commit -m "feat: 変更内容"
-git push -u origin feature/function-name
-```
-
-同じブランチで2回目以降のpushは以下を使用する。
-
-```bash
-git push
-```
-
-※ ブランチ名とコミットメッセージは実際の作業内容に合わせて変更する。
-
-※ コミット前に不要なファイルや機密情報が含まれていないか確認する。
+- 作業開始前にdevelopの最新状態を取得する。
+- コミット前に変更内容を確認する。
+- 不要なファイルや機密情報を含めない。
 
 #### コミットメッセージの命名ルール
 
@@ -161,16 +126,6 @@ git push
 | 機能の取り込み | develop | 作業用ブランチ |
 | 最終マージ | main | develop |
 
-#### PRの作成手順
-
-1. 作業用ブランチにpushする。
-2. GitHubの「Pull requests」を開く。
-3. 「New pull request」をクリックする。
-4. baseとcompareを指定する。
-5. 変更内容を確認する。
-6. タイトル・説明を入力してPRを作成する。
-7. Reviewersから他のメンバーにレビューを依頼する。
-
 #### PRの記載内容
 
 - 変更内容
@@ -178,6 +133,7 @@ git push
 - 関連Issue番号
 
 PRには「Refs #5」のように関連Issueを記載する。
+PR作成後は、他のメンバーにレビューを依頼する。
 
 ### 5. レビュー
 
@@ -195,21 +151,7 @@ PRには「Refs #5」のように関連Issueを記載する。
 - 他の機能に悪影響がないか。
 - 不要なファイルや機密情報が含まれていないか。
 - PRの取り込み先が正しいか。
-
-#### レビューの操作手順
-
-1. 対象のPRを開く。
-2. 「Files changed」で変更内容を確認する。
-3. 「Review changes」をクリックする。
-4. レビュー結果を選択する。
-5. 「Submit review」をクリックする。
-
-| 種類 | 用途 |
-| --- | --- |
-| Comment | コメント・質問 |
-| Approve | 承認 |
-| Request changes | 修正依頼 |
-
+  
 修正を依頼された場合は、同じ作業用ブランチで修正・pushし、再度レビューを依頼する。
 
 ### 6. マージ
