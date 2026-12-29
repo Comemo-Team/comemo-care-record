@@ -74,7 +74,7 @@ CoMemoは、保育士と保護者が子どもの日々の様子を記録・共�
 | --- | --- |
 | バックエンド | Java 21 |
 | フロントエンド | HTML、CSS、JavaScript |
-| フレームワーク | Spring Boot 4.1.2 |
+| フレームワーク | Spring Boot 4.1.4 |
 | データベース | PostgreSQL 15.17 |
 | ORM | Spring Data JPA（Spring Bootに準拠） |
 | 認証・認可 | Spring Security（採用予定） |
